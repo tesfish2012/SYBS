@@ -1,0 +1,29 @@
+# ----------------------------
+# Node backend
+# ----------------------------
+backend/node_modules/
+backend/.env
+backend/npm-debug.log*
+backend/yarn-error.log*
+backend/.DS_Store
+
+# ----------------------------
+# Vue frontend
+# ----------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/npm-debug.log*
+frontend/yarn-error.log*
+frontend/.DS_Store
+
+# ----------------------------
+# OS files
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Logs
+# ----------------------------
+*.log
